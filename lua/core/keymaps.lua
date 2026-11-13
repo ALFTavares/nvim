@@ -4,8 +4,7 @@ vim.g.maplocalleader = " "
 local map = vim.keymap.set
 
 map("n", "<Esc>", "<cmd>nohlsearch<CR>", { desc = "Clear search highlight" })
-map("n", "<leader>w", "<cmd>write<CR>", { desc = "Save file" })
-map("n", "<leader>q", "<cmd>quit<CR>", { desc = "Quit window" })
+map("n", "<leader>e", "<cmd>Explore<CR>", { desc = "Open Explorer" })
 
 -- Window navigation
 map("n", "<C-h>", "<C-w>h", { desc = "Go to left window" })

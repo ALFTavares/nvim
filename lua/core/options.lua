@@ -19,3 +19,9 @@ opt.signcolumn = "yes"
 opt.termguicolors = true
 opt.undofile = true
 opt.scrolloff = 8
+
+-- Map .mdx files to the markdown.mdx filetype (marksman's lspconfig lists it)
+vim.filetype.add({ extension = { mdx = "markdown.mdx" } })
+
+-- Perl provider off: Neovim::Ext isn't packaged in the repos or the AUR
+vim.g.loaded_perl_provider = 0

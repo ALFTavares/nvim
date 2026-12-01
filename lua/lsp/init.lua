@@ -4,7 +4,12 @@
 
 -- Servers to enable; each must be installed on the system,
 -- e.g. "lua_ls" (lua-language-server), "pyright", "bashls".
-local servers = { "marksman" }
+local servers = {
+    "marksman",
+    -- C# / .NET 10, config from nvim-lspconfig (AUR: roslyn-language-server).
+    -- Loads the nearest .sln/.slnx, or the .csproj if there's no solution.
+    "roslyn_ls",
+}
 
 vim.lsp.enable(servers)
 
